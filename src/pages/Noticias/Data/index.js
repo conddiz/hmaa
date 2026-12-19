@@ -1,3 +1,4 @@
+
 const noticias = [
   {
     id: 4,
@@ -34,6 +35,35 @@ const noticias = [
   },
 
   {
+    id: 5,
+
+    imagem: "/porta.jpeg",
+
+    titulo:
+      "Hospital Agenor Araújo inicia sessões de quimioterapia e amplia assistência oncológica em Iguatu",
+
+    data: "24 DE OUTUBRO DE 2026",
+
+    texto:
+      "O Hospital e Maternidade Dr. Agenor Araújo (HMAA), em Iguatu, iniciou as sessões de quimioterapia no dia 22 de outubro de 2026. A nova etapa representa um avanço importante para a assistência oncológica na Região Centro-Sul do Ceará, permitindo que pacientes realizem o tratamento na própria cidade, reduzindo deslocamentos para outros municípios.",
+
+    tags: [
+      "Oncologia",
+      "Quimioterapia",
+      "Saúde",
+      "Iguatu",
+      "Centro-Sul",
+    ],
+
+    fontes: [
+      {
+        nome: "Jornal A Praça",
+        url: "https://www.jornalapraca.com.br/hospital-agenor-araujo-inicia-sessoes-de-quimioterapia-e-amplia-assistencia-oncologica-em-iguatu/",
+      },
+    ],
+  },
+
+  {
     id: 2,
 
     imagem: "uti1.jpeg",
@@ -64,14 +94,6 @@ const noticias = [
 
   // {
   //   id: 1,
-  //   imagem: "image.jpg",
-  //   titulo: "Image",
-  //   data: "03/05/2022",
-  //   texto: "Texto aqui",
-  // },
-
-  // {
-  //   id: 5,
   //   imagem: "image.jpg",
   //   titulo: "Image",
   //   data: "03/05/2022",

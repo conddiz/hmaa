@@ -139,8 +139,9 @@
 
 .cardImagem {
   width: 100%;
-  aspect-ratio: 4/3;
-  object-fit: contain;
+  height: 140px;
+  object-fit: cover;
+  display: block;
   margin-bottom: 0.6rem;
 }
 

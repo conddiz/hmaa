@@ -261,6 +261,7 @@
   color: #222;
   font-weight: 600;
   line-height: 1.3;
+  
 }
 
 .newsDate {
@@ -275,6 +276,7 @@
   font-size: 0.95rem;
   line-height: 1.4;
   margin-bottom: 0.5rem;
+   text-align: justify;
 }
 
 .newsLink {
