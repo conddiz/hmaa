@@ -1,5 +1,21 @@
-
 const noticias = [
+  {
+    id: 5,
+    titulo:
+      "Hospital Agenor Araújo inicia sessões de quimioterapia e amplia assistência oncológica em Iguatu",
+    data: "24/10/2026",
+    resumo:
+      "Após dois meses de funcionamento do Centro de Oncologia, o hospital inicia as sessões de quimioterapia em Iguatu, ampliando a assistência aos pacientes da Região Centro-Sul.",
+    imagem: "/porta.jpeg",
+    link: "/noticias/5",
+    fontes: [
+      {
+        nome: "Jornal A Praça",
+        url: "https://www.jornalapraca.com.br/hospital-agenor-araujo-inicia-sessoes-de-quimioterapia-e-amplia-assistencia-oncologica-em-iguatu/",
+      },
+    ],
+  },
+
   {
     id: 2,
     titulo:

@@ -34,6 +34,12 @@ function NoticiasDetalhe() {
         {noticia.titulo}
       </h1>
 
+      {noticia.resumo && (
+        <p className={styles.resumo}>
+          {noticia.resumo}
+        </p>
+      )}
+
       <p className={styles.date}>
         {noticia.data}
       </p>
@@ -125,7 +131,7 @@ function NoticiasDetalhe() {
         to="/noticias"
         className={styles.backButton}
       >
-        ← Voltar para Notícias
+        ← Voltar
       </Link>
     </div>
   );
